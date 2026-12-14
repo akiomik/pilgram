@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- numpy is now required at version 1.23.2 or later, the first release that supports Python 3.11.
+
+### Removed
+
+- Support for Python 3.10, which reached end of life in October 2026. Pillow 13, which carries the latest security fixes, requires Python 3.11 or later. Use pilgram 2.0.0 if you need Python 3.10.
+
 ## [2.0.0] - 2025-11-23
 
 ### Added
