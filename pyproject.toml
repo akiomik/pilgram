@@ -5,7 +5,7 @@ description = "library for instagram filters"
 authors = [{name = "Akiomi Kamakura", email = "akiomik@gmail.com"}]
 license = "Apache-2.0"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 keywords = [
     "pillow",
     "instagram",
@@ -20,7 +20,6 @@ classifiers = [
     "License :: OSI Approved :: Apache Software License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -29,7 +28,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
-    "numpy>=1.21.0",  # Minimum version that supports Python 3.10
+    "numpy>=1.23.2",  # Minimum version that supports Python 3.11
     "Pillow>=10.3.0", # Minimum version that support ImageMath.lambda_eval
 ]
 
