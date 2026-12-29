@@ -15,6 +15,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Support for Python 3.10, which reached end of life in October 2026. Pillow 13, which carries the latest security fixes, requires Python 3.11 or later. Use pilgram 2.0.0 if you need Python 3.10.
 
+### Fixed
+
+- Horizontal gradients from `pilgram.util.linear_gradient_mask` and `pilgram.util.linear_gradient` covering only the center of non-square images, which affected the `aden` filter ([#176]).
+
 ## [2.0.0] - 2025-11-23
 
 ### Added
@@ -109,3 +113,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.0.0]: https://github.com/akiomik/pilgram/releases/tag/v1.0.0
 [#1]: https://github.com/akiomik/pilgram/issues/1
 [#16]: https://github.com/akiomik/pilgram/issues/16
+[#176]: https://github.com/akiomik/pilgram/issues/176
