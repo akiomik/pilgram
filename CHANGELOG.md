@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-29
+
 ### Changed
 
 - numpy is now required at version 1.23.2 or later, the first release that supports Python 3.11.
@@ -102,7 +104,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - CSS filters on `pilgram.css`: `brightness`, `contrast`, `grayscale`, `hue_rotate`, `saturate` and `sepia`.
 - Blend modes on `pilgram.css.blending`: `color`, `color_burn`, `color_dodge`, `exclusion`, `hard_light`, `hue`, `overlay` and `soft_light`.
 
-[Unreleased]: https://github.com/akiomik/pilgram/compare/v2.0.0...HEAD
+[Unreleased]: https://github.com/akiomik/pilgram/compare/v2.1.0...HEAD
+[2.1.0]: https://github.com/akiomik/pilgram/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/akiomik/pilgram/compare/v1.2.1...v2.0.0
 [1.2.1]: https://github.com/akiomik/pilgram/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/akiomik/pilgram/compare/v1.1.0...v1.2.0

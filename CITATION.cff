@@ -16,9 +16,9 @@ keywords:
 - image processing
 - data augmentation
 - image augmentation
-version: 2.0.0
+version: 2.1.0
 doi: 10.5281/zenodo.6086991
-date-released: 2025-11-23
+date-released: 2026-12-29
 license: Apache-2.0
 repository-artifact: https://pypi.org/project/pilgram/
 repository-code: https://github.com/akiomik/pilgram
